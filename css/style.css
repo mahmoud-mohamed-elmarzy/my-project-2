@@ -1,0 +1,942 @@
+/* all code */
+
+/* start Global  */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Exo, sans-serif;
+}
+
+:root {
+  --mybackground: #8e52ff;
+  --mybackground-white: white;
+  --mybacground-gray: #d1d5dc;
+  --mybackground-yellow: #f3c70b;
+  --mybackground-green: #61ca53;
+  --mybackground-white-light: #e5e7eb;
+  --background-foshia: #7f22fe;
+}
+
+::selection {
+  background-color: #8e52ff;
+  color: white;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.style-title {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.style-title h2 {
+  font-size: 36px;
+}
+
+.style-title h2 b {
+  color: var(--mybackground);
+  font-weight: 700;
+}
+
+.style-title p {
+  padding: 20px;
+  font-size: 20px;
+}
+
+.stars {
+  list-style: none;
+}
+
+.line {
+  width: 100%;
+  background-color: #dadee3;
+  height: 1px;
+}
+
+/* end Global */
+
+/* start local */
+/* start navbar  */
+.all-nav {
+  background-color: #f5f3ff;
+  padding: 20px 0;
+  border-block: 1px solid #ddd5ff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  min-height: 50px;
+}
+
+.navbar .Mavic-nav,
+.navbar ul {
+  display: inline-block;
+  vertical-align: middle;
+  width: 49%;
+}
+
+.navbar .Mavic-nav .helecoter-img {
+  background-color: var(--mybackground);
+  width: 35px;
+  height: 35px;
+  overflow: auto;
+  border-radius: 7px;
+}
+
+.navbar .Mavic-nav .helecoter-img i {
+  color: var(--mybackground-white);
+  width: 80%;
+  display: block;
+  margin: 10px auto 0 auto;
+}
+
+.navbar .Mavic-nav b {
+  font-size: 25px;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+.Mavic-nav .helecoter-img,
+.Mavic-nav b {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.navbar ul {
+  list-style: none;
+  text-align: right;
+}
+
+.navbar ul li {
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: 10px;
+  padding-inline: 15px;
+}
+
+.navbar ul li.action a,
+.navbar ul li a:hover {
+  color: #891afc;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+.action.line-navbar,
+.line-navbar {
+  height: 2px;
+  background-color: #891afc;
+}
+
+.action .line-navbar {
+  width: 100%;
+}
+
+.line-navbar {
+  width: 0;
+  transition: 0.3s all linear;
+}
+
+.navbar ul li:not(.active):hover .line-navbar {
+  width: 100%;
+}
+
+/* end navbar  */
+
+/* start dji-mavic */
+.dji-mavic {
+  padding: 150px 0;
+}
+
+.mavic-img,
+.mavic-text {
+  width: 45%;
+  float: left;
+}
+
+.mavic-img {
+  border: 3px solid #e0e2e6;
+  padding: 20px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.mavic-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.mavic-img p {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  background-color: var(--mybackground);
+  padding: 5px 10px;
+  border-radius: 15px;
+  color: var(--mybackground-white);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.mavic-text {
+  padding-left: 50px;
+  line-height: 2.3;
+}
+
+.mavic-text .Free-all ul {
+  list-style: none;
+}
+
+.mavic-text .Free-all ul li {
+  float: left;
+  background-color: #a784ff;
+  color: var(--mybackground-white);
+  padding: 0 10px;
+  font-weight: bolder;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 0 6px;
+}
+
+.mavic-text .Free-all h1 {
+  font-size: 50px;
+}
+
+.mavic-text .Free-all h1 b {
+  color: var(--mybackground);
+}
+
+.mavic-text .Free-all h1 ~ p {
+  font-size: 19px;
+  line-height: 2;
+}
+
+.mavic-text .interest-free {
+  margin: 20px 0;
+}
+
+.mavic-text .interest-free b {
+  float: left;
+  text-align: center;
+}
+
+.mavic-text .interest-free b:nth-child(2) {
+  margin-top: 10px;
+}
+
+.mavic-text .interest-free b:nth-child(3) {
+  margin-top: 20px;
+}
+
+.mavic-text .interest-free b:first-child {
+  font-size: 30px;
+}
+
+.mavic-text .interest-free b:nth-child(2) {
+  font-size: 23px;
+  text-decoration: line-through;
+  margin-left: 20px;
+}
+
+.mavic-text .interest-free b:nth-child(3) {
+  background-color: #f9e2e2;
+  color: red;
+  border-radius: 20px;
+  padding: 0 10px;
+  font-size: 14px;
+  margin-left: 20px;
+}
+
+.mavic-text .mavic-btn button {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s all linear;
+}
+
+.mavic-text .mavic-btn button:nth-child(1) {
+  background-color: var(--mybackground);
+  color: var(--mybackground-white);
+  margin-bottom: 20px;
+}
+
+.mavic-text .mavic-btn button:nth-child(2) {
+  background-color: transparent;
+  border: 2px solid var(--mybacground-gray);
+}
+
+.mavic-text .mavic-btn button i {
+  padding-right: 30px;
+}
+
+.mavic-text .mavic-btn button:hover {
+  transform: scale(1.1);
+}
+
+/* end dji-mavic */
+/* start How */
+#how {
+  background-color: #f7f5ff;
+}
+
+.how-we {
+  padding-block: 30px;
+}
+
+.table-all {
+  border: 2px solid var(--mybacground-gray);
+  border-radius: 20px;
+  margin-top: 60px;
+}
+
+.bg-white {
+  background-color: var(--mybackground-white);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.table-all table {
+  width: 100%;
+  position: relative;
+  z-index: 0;
+}
+
+.background-table-index {
+  position: absolute;
+  width: 20%;
+  top: 0;
+  bottom: 0;
+  left: 20%;
+  background-color: #ede9fe;
+  border-radius: 20px;
+  z-index: -1;
+}
+
+.table-all table tr td,
+.table-all table tr th {
+  width: 20%;
+}
+
+.table-all table thead tr th {
+  line-height: 2;
+  padding-block: 20px;
+}
+
+.table-all table thead tr th:first-child b {
+  text-align: left;
+}
+
+.table-all table thead tr th b {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+}
+.table-all table thead tr th:nth-child(2) b:nth-child(2) {
+  font-weight: 400;
+}
+.table-all table thead tr th b:nth-child(2) {
+  font-size: 14px;
+  color: #797282;
+}
+
+.table-all table thead tr th:nth-child(2) b {
+  color: #700fe7;
+}
+
+.table-all table tbody tr td:not(.table-all table tbody tr td.line),
+.table-all table tfoot tr td {
+  padding-block: 20px;
+}
+
+.table-all table tbody tr td:not(:first-child),
+.table-all table tfoot tr td:not(:first-child) {
+  text-align: center;
+}
+
+.table-all table tbody tr td:first-child i {
+  padding-right: 25px;
+}
+
+.table-all table tbody tr:nth-child(17) td:not(:first-child) {
+  font-size: 23px;
+}
+
+.icon1 {
+  color: #5cb9dc;
+}
+
+.icon2 {
+  color: #5cbca8;
+}
+
+.icon3 {
+  color: var(--mybackground-green);
+}
+
+.icon4 {
+  color: #e96629;
+}
+
+.icon5 {
+  color: #e74f57;
+}
+
+.icon6 {
+  color: #55a7f5;
+}
+
+.icon7 {
+  color: #615fff;
+}
+
+.icon8 {
+  color: #437fff;
+}
+
+.icon9 {
+  color: #f0b118;
+}
+
+.Only-fisrt td:nth-child(3),
+.Only-fisrt td:nth-child(4),
+.Only-fisrt td:nth-child(5),
+.Only-second td:nth-child(3),
+.Only-second td:nth-child(5) {
+  color: #e7472c;
+}
+
+.line-head {
+  width: 100%;
+  background-color: #dadee3;
+  height: 2px;
+}
+
+.table-all table tbody tr td:nth-child(2) b {
+  background-color: var(--mybackground);
+  color: var(--mybackground-white);
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+
+.table-all tbody tr:nth-child(17) td:nth-child(2) {
+  color: var(--mybackground);
+}
+
+.table-all tbody tr:nth-child(17) td:not(:first-child),
+.table-all tfoot tr td,
+.Winner b {
+  font-weight: bold;
+}
+
+.table-all tfoot tr td:not(:first-child) ul {
+  padding-block: 20px;
+}
+
+.table-all tfoot tr td:not(:first-child) ul li {
+  color: var(--mybackground-yellow);
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.table-all tfoot tr td:not(:first-child) ul li .fa-gray {
+  color: var(--mybacground-gray);
+}
+
+.Winner {
+  background-color: var(--mybackground-white);
+  width: 33%;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #e7e9ed;
+  margin: 50px auto;
+}
+
+.winner-icon,
+.winner-text {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.winner-icon {
+  font-size: 30px;
+  width: 10%;
+  color: var(--mybackground-green);
+}
+
+.winner-text {
+  width: 88%;
+  padding-left: 20px;
+}
+
+.winner-text b {
+  color: var(--mybackground-green);
+  font-size: 20px;
+}
+
+.winner-text p {
+  padding-top: 10px;
+  color: #6fa742;
+}
+
+/* end How */
+
+/* start What */
+.reviews,
+.Verified {
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* start reviews */
+.parent-what {
+  padding-block: 30px;
+}
+
+.parent-what .reviews {
+  width: 30%;
+  border: 3px solid var(--mybackground-white-light);
+  padding: 25px;
+  border-radius: 20px;
+  position: sticky;
+  top: 50px;
+}
+
+.parent-what .reviews .heading-reviews {
+  text-align: center;
+}
+
+.parent-what .reviews .heading-reviews h3 {
+  font-size: 50px;
+  font-weight: bolder;
+}
+.parent-what .reviews .heading-reviews ul {
+  padding-block: 20px;
+}
+.parent-what .reviews .heading-reviews ul li {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.parent-what .reviews .heading-reviews ul li i {
+  color: var(--mybackground-yellow);
+  font-size: 25px;
+}
+
+.reviews .reviews-lines {
+  margin-block: 20px;
+}
+
+.reviews .reviews-lines .reviews-line p {
+  font-size: 13px;
+}
+
+.reviews .reviews-lines .reviews-line p,
+.reviews .reviews-lines .reviews-line .parent-line {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.reviews .reviews-lines .reviews-line .parent-line {
+  width: 80%;
+  height: 11px;
+  background-color: var(--mybackground-white-light);
+  border-radius: 10px;
+  margin-block: 10px;
+}
+
+.reviews .reviews-lines .reviews-line .parent-line .child-line {
+  background-color: #f0b118;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.parent-line .child-line1 {
+  width: 78%;
+}
+
+.parent-line .child-line2 {
+  width: 15%;
+}
+
+.parent-line .child-line3 {
+  width: 5%;
+}
+
+.parent-line .child-line4 {
+  width: 1.5%;
+}
+
+.parent-line .child-line5 {
+  width: 0.5%;
+}
+
+.reviews .reviews-text {
+  text-align: center;
+}
+
+.reviews .reviews-text div {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  margin: 20px;
+}
+
+.reviews .reviews-text div b {
+  font-size: 23px;
+}
+
+/* end reviews */
+
+/* start Verified */
+.Verified {
+  width: 60%;
+  margin-inline: 60px;
+}
+
+.Verified-child {
+  border: 3px solid var(--mybackground-white-light);
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.Verified-heading {
+  padding-bottom: 20px;
+}
+
+.Verified-heading-image {
+  width: 60%;
+}
+
+.Verified-heading-image .photo {
+  width: 15%;
+}
+
+.Verified-heading-image .Purchase {
+  width: 70%;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.Verified-heading-image .photo,
+.Verified-heading-image .Purchase {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.Purchase .list-stars .stars,
+.Purchase .list-stars .stars li,
+.Purchase .list-stars p,
+.Verified-heading-image {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.Verified-heading-image .photo img {
+  width: 100%;
+  border-radius: 50%;
+  border: 2px solid #a784ff;
+}
+
+.Purchase .list-stars .stars li i {
+  color: var(--mybackground-yellow);
+}
+
+.Purchase .list-stars p {
+  padding-left: 15px;
+}
+
+.Verified-heading-text {
+  width: 30%;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: right;
+  margin-left: 65px;
+}
+
+.Verified-heading-text b {
+  color: #5d0ec0;
+  background-color: #ede9fe;
+  padding: 5px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.Verified-heading-text p {
+  margin-top: 10px;
+}
+
+.Verified-text p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.btn-parent {
+  padding-block: 30px;
+  text-align: center;
+}
+
+.btn-parent button {
+  background-color: #8e51ff;
+  color: var(--mybackground-white);
+  padding-block: 20px;
+  width: 30%;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bolder;
+  transition: 0.4s all linear;
+}
+
+.btn-parent button:hover {
+  background-color: transparent;
+  border: 1px solid #8e51ff;
+  color: #8e51ff;
+}
+
+/* end Verified */
+/* end What */
+
+/* start Complete */
+#Complete {
+  background-color: #f7f5ff;
+  margin-top: 40px;
+}
+
+.Complete-parent .Complete-child {
+  border: 2px solid var(--mybackground-white-light);
+  background-color: var(--mybackground-white);
+  border-radius: 20px;
+  width: 23.3%;
+  line-height: 2;
+  padding: 20px;
+  float: left;
+  margin-inline: 10px;
+}
+
+.Complete-child .Complete-image {
+  position: relative;
+}
+
+.Complete-child .Complete-image img {
+  width: 100%;
+  border-radius: 20px;
+  transition: 0.3s all linear;
+}
+
+.Complete-parent .Complete-child:hover .Complete-image img {
+  transform: scale(1.1);
+}
+
+.Complete-child .Complete-image span {
+  font-weight: bolder;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-radius: 20px;
+  padding: 0px 10px;
+  font-size: 14px;
+  color: var(--mybackground-white);
+}
+
+.Complete-child .Complete-image span.Accessory {
+  background-color: #5cbca8;
+}
+
+.Complete-child .Complete-image span.Essential {
+  background-color: var(--mybackground-green);
+}
+
+.Complete-child .Complete-image span.Power {
+  background-color: #5cb9dc;
+}
+
+.Complete-child .Complete-image span.Safety {
+  background-color: #e96629;
+}
+
+.Complete-child b {
+  font-size: 26px;
+}
+
+.btn-Complate p {
+  float: left;
+  font-size: 26px;
+  font-weight: bolder;
+}
+
+.btn-Complate button {
+  float: right;
+  padding: 10px 20px;
+  background-color: var(--mybackground);
+  border-radius: 20px;
+  color: var(--mybackground-white);
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-View {
+  padding-block: 60px;
+  text-align: center;
+}
+
+.btn-View button {
+  padding: 20px 40px;
+  background-color: transparent;
+  border: 2px solid var(--background-foshia);
+  color: var(--background-foshia);
+  transition: 0.3s all linear;
+  cursor: pointer;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bolder;
+}
+
+.btn-View button:hover {
+  background-color: var(--background-foshia);
+  color: var(--mybackground-white);
+}
+
+/* end Complete */
+
+/* start footer */
+#footer {
+  background-color: #101828;
+  color: var(--mybackground-white);
+  padding-block: 40px;
+}
+
+.Products-child {
+  width: 24%;
+  display: inline-block;
+  line-height: 2;
+}
+
+.Products-child .heading-icon,
+.Products-child p,
+.Products-child .icones,
+.Products-child b,
+.Products-child ul {
+  margin-block: 20px;
+}
+
+.Products-child p {
+  width: 95%;
+}
+
+.Products-child .heading-icon .icon-helacopter {
+  background-color: var(--background-foshia);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.Products-child .heading-icon .icon-helacopter,
+.Products-child .heading-icon h3 {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.Products-child .icones i {
+  width: 20%;
+  padding-block: 15px;
+  border-radius: 10px;
+  display: inline-block;
+  vertical-align: middle;
+  transition: 0.3s all linear;
+  background-color: #3d558359;
+  cursor: pointer;
+}
+
+.Products-child .icones i:nth-child(1):hover {
+  background-color: #3f77f3;
+}
+
+.Products-child .icones i:nth-child(2):hover {
+  background-color: #52a2f3;
+}
+
+.Products-child .icones i:nth-child(3):hover {
+  background-color: #e4405f;
+}
+
+.Products-child .icones i:nth-child(4):hover {
+  background-color: #e62e2d;
+}
+
+.Products-child b {
+  font-size: 18px;
+}
+
+.Products-child ul {
+  list-style: none;
+  line-height: 2.5;
+}
+
+.Products-child ul li {
+  opacity: 0.5;
+  transition: 0.3s all linear;
+  cursor: pointer;
+}
+
+.Products-child ul li:hover {
+  opacity: 1;
+}
+
+.line-footer {
+  margin-block: 60px;
+  height: 1px;
+  background-color: #1d2939;
+}
+
+.Terms-Service p,
+.Terms-Service .Terms-images {
+  width: 49%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.Terms-Service .Terms-images {
+  text-align: right;
+}
+
+.Terms-Service .Terms-images div {
+  background-color: var(--mybackground-white);
+  padding-block: 15px;
+  width: 15%;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 10px;
+  margin-inline: 10px;
+}
+
+.Terms-Service .Terms-images img {
+  width: 100%;
+  height: 15px;
+}
+
+/* end footer */
+/* end local */
